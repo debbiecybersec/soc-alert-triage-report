@@ -1,0 +1,10 @@
+ALERT: Multiple failed SSH login attempts detected
+Time window: 2025-12-31 14:01–14:03 UTC
+Target host: scanme.nmap.org (45.33.32.156)
+Service: SSH (port 22)
+Source IPs:
+ 203.0.113.10 (5 failures)
+ 198.51.100.99 (5 failures)
+
+Notes:
+Potential brute-force or credential stuffing attempt against SSH.
